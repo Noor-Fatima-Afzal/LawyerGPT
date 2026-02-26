@@ -1,0 +1,64 @@
+/* Profile Page Styling */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;  /* Ensure full width */
+    background: linear-gradient(to right, #1a1a1a, #121212); /* Adjusted */
+    color: #f5f5f5;
+    overflow: hidden; /* Prevent unwanted scrolling */
+}
+
+
+.profile-card {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 215, 0, 0.2);
+    text-align: center;
+    width: 350px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.profile-card:hover {
+    transform: scale(1.05);
+}
+
+.profile-card h2 {
+    color: gold;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    font-size: 18px;
+    margin: 8px 0;
+    color: #f5f5f5;
+}
+
+.loading {
+    font-size: 20px;
+    color: gold;
+}
+
+.error {
+    font-size: 18px;
+    color: red;
+}
+
+/* Logout Button */
+.logout-button {
+    background-color: transparent;
+    color: gold;
+    border: 1px solid gold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.logout-button:hover {
+    background-color: gold;
+    color: #121212;
+}

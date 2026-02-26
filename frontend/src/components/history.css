@@ -1,0 +1,79 @@
+/* Main container */
+.history-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #1a1a1d 0%, #2a2a2e 100%);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+/* Header */
+.history-header {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(to right, gold, white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+/* Scrollable list */
+.history-list {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* Each chat item */
+.history-item {
+    padding: 12px;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #2a2a2e 0%, #444 100%);
+    border-left: 5px solid gold;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+/* User question */
+.history-query {
+    font-weight: bold;
+    color: gold;
+    background: linear-gradient(to right, gold, white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+}
+
+/* AI response */
+.history-response {
+    background: rgb(238, 223, 134);
+    color: black;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* No history message */
+.no-history {
+    text-align: center;
+    color: red;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Scrollbar customization */
+.history-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+    background: rgb(209, 194, 108);
+    border-radius: 5px;
+}
+
+.history-list::-webkit-scrollbar-track {
+    background: #2a2a2e;
+}

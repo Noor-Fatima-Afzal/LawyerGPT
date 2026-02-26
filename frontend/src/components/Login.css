@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center the entire login form */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f5f5;
+  margin: 0;
+  background: inherit; /* To extend the gradiant for whole body */
+}
+
+.login-container {
+  width: 400px;
+  padding: 25px;
+  background-color: #1c1c1e;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  color: #f5f5f5;
+  font-family: 'Playfair Display', serif;
+  box-sizing: border-box;
+}
+
+.login-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.justice-icon {
+  font-size: 30px;
+  color: gold;
+  margin-right: 8px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 2px solid gold;
+  border-radius: 5px;
+  background: #2a2a2e;
+  color: white;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: gold;
+  color: black;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s ease-in-out;
+}
+
+.login-container button:hover {
+  background-color: #b8860b;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.message.success {
+  color: lightgreen;
+}
+
+.message.error {
+  color: red;
+}
+
+/* Register Now Section */
+.register-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #f5f5f5;
+}
+
+.register-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2a2a2e;
+  color: gold;
+  font-weight: bold;
+  border: 2px solid gold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s ease-in-out;
+  margin-top: 5px;
+}
+
+.register-button:hover {
+  background-color: #b8860b;
+  color: black;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a1d, #3a3a3f, #1a1a1d);
+  color: white;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
